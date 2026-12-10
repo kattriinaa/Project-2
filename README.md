@@ -56,7 +56,7 @@ final_project/
 ## Встановлення
 
 ```bash
-git clone https://github.com/<your-username>/final_project.git
+git clone https://github.com/kattriinaa/Project-2.git
 cd final_project
 
 python -m venv venv
