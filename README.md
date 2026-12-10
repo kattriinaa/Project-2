@@ -135,6 +135,12 @@ allure serve reports/allure-results
 flake8 .
 ```
 
-## Скріншот звіту Allure
+## Скріншоти звіту Allure
+
+Загальний огляд: 12 тестів, 100% успішних.
 
 ![Allure report](docs/allure-report.png)
+
+Кроки наскрізного сценарію покупки (Behaviors):
+
+![Allure steps](docs/allure-steps.png)
